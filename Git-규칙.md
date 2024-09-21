@@ -1,10 +1,16 @@
 
 ## 브랜치 규칙
+### 전략
+- c4-cometrue org에 존재하는 레포에 "base branch"를 생성합니다.
+- 이후, 각 Step 마다 해당 브랜치를 베이스로 하는 새로운 "step branch"를 생성합니다.
+- PR은 대표 브랜치 <- Step 브랜치로 진행합니다.
+
+### 이름 규칙
 #### base branch: `<과제 이름>/<닉네임>`
     ex) my_storage/KoKo
 
-#### step branch: `<과제 이름>/<스텝>_<닉네임>`
-    ex) my_storage/step1_KoKo
+#### step branch: `<과제 이름>/<닉네임>_<스텝>`
+    ex) my_storage/KoKo_step1
 
 
 ## 커밋 규칙
