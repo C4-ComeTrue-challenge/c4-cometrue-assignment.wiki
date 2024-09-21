@@ -3,7 +3,7 @@
 #### base branch: `<과제 이름>/<닉네임>`
     ex) my_storage/KoKo
 
-#### step 별 branch: `<과제 이름>/<스텝>_<닉네임>`
+#### step branch: `<과제 이름>/<스텝>_<닉네임>`
     ex) my_storage/step1_KoKo
 
 
