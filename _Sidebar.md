@@ -1,5 +1,6 @@
 ### 📏 [[규칙]]
 - [[ Git 규칙 ]]
+- [[ 추가 요구사항 ]]
 
 ### 💾 [My-Storage](https://github.com/C4-ComeTrue-challenge/c4-cometrue-assignment/wiki/My-Storage)
 
