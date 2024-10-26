@@ -10,6 +10,7 @@
 
 ### 🛒 [Opener-Market](https://github.com/C4-ComeTrue-challenge/c4-cometrue-assignment/wiki/Opener-Market)
 #### [Dr-KoKo(Opener-Market)](https://github.com/C4-ComeTrue-challenge/c4-cometrue-assignment/wiki/Dr%E2%80%90KoKo(Opener%E2%80%90Market))
+#### [PaikMyeongGyu(Opener-Market)](https://github.com/C4-ComeTrue-challenge/c4-cometrue-assignment/wiki/PaikMyeongGyu(Opener%E2%80%90Market))
 
 ### 👥 [Popping-Community](https://github.com/C4-ComeTrue-challenge/c4-cometrue-assignment/wiki/Popping-Community)
 
