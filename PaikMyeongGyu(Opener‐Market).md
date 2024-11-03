@@ -135,6 +135,7 @@ https://techblog.woowahan.com/2709/
 그냥 다른 분들 어떻게 했나 보면서 트러블 슈팅 관련 고민 거리 적어놓은 게 있긴 한데 다 맞는 것 같진 않고 이런 고민을 해봤다? 하는 부분을 저도 참고만 했습니다.<br>
 https://delay100.tistory.com/208<br>
 https://seungjjun.tistory.com/328?category=1065281
+
 ---
 
 개인적으로 Redis를 통해서 재고 관리를 어떻게 할 수 있을까를 계속 공부해보면서 생각을 해봤는데 우선은 아래와 같이 결론을 전 지었습니다.
